@@ -1,5 +1,5 @@
 {
-    "sypPerUsd": 15800,
+    "sypPerUsd": 14300,
     "usdPer": {
         "EUR": 1.144843,
         "SAR": 0.266667,
@@ -8,6 +8,6 @@
         "TRY": 0.021232,
         "JOD": 1.410437
     },
-    "updatedAt": "2026-12-18T17:53:34.075Z",
+    "updatedAt": "2026-12-19T11:00:48.670Z",
     "source": "firecrawl-auto"
 }
